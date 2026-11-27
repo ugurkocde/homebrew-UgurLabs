@@ -2,9 +2,9 @@
 cask "tenuvault" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.5.3"
-  sha256 arm:   "fb753eb087aac9475bfd2f92ec8b1d2f9da7ff09393633ec16e93e7fa263add8",
-         intel: "90bafe9d042f3f1d69943f0c7b3cfbde7ea1c9db135e595da5d1bc7c72464b51"
+  version "0.5.4"
+  sha256 arm:   "004d9c8964dafe6f842b8fad3b291de82a687faaaf74cfb4a4fa281894ddc14d",
+         intel: "e6b7fe4cd23d7524662b2aaaecedfccbf0399a5d7a07c5ade01fc327c0dec48a"
 
   url "https://github.com/ugurkocde/TenuVault/releases/download/v#{version}/TenuVault-#{version}-mac-#{arch}.dmg",
       verified: "github.com/ugurkocde/TenuVault/"
